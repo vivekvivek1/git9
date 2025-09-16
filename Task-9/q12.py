@@ -1,0 +1,6 @@
+s=(1,2,3,4,5)
+print(s)
+l=list(s)
+print(l)
+l.remove(3)
+print(l)
